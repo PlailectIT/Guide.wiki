@@ -14,5 +14,5 @@
 [Cambio Regione](Region-Changing)     
 [Aggiornamento arm9loaderhax](Updating-arm9loaderhax/)    
 
-[Donazioni](Donations)    
-[Crediti](Credits)    
+[Donazioni](Donazioni)    
+[Crediti](Crediti)    
