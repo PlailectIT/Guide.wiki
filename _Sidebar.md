@@ -15,4 +15,4 @@
 [Aggiornamento arm9loaderhax](Updating-arm9loaderhax/)    
 
 [Donazioni](Donazioni)    
-[Crediti](Crediti)    
+[Crediti](Credits)    
