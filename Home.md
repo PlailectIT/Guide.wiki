@@ -1,35 +1,24 @@
-## If you were in the middle of the old guide, you can still access it by clicking [here](https://github.com/Plailect/Guide_RedNAND/wiki)
+#### Prima di iniziare la guida devi conoscere i rischi dell'hacking del 3DS: ogni volta che modifichi un sistema, c'è sempre la possibilità che il tuo sistema venga hardbrickato (bloccato permanentemente). Questi casi sono rari, ma c'è comunque una possibilità quindi assicurati di seguire ESATTAMENTE tutte le indicazioni.
 
-#### This guide needs *your* help to seed [these](https://github.com/Plailect/Guide/archive/gh-pages.zip) torrents!
+Questa guida è stata scritta per aiutare un utente a portare il proprio 3DS da un firmware standard a un firmware personalizzato (arm9loaderhax) che ti permette di avere quasi il controllo completo del 3DS (e di fare svariate cose come installare software al menù home).
 
-#### To use the [torrent](https://en.wikipedia.org/wiki/Torrent_file) files in this guide, you will need a torrent client like [this](https://sourceforge.net/projects/trqtw/) one
+#### C'è stata un po' di confusione circa i dispositivi degli utenti e dei nomi del modello del proprio 3DS, visita [questa pagina](ip pagina) per le immagini dei modelli dei 3DS.
 
-#### Read all of the introductory pages before proceeding.
+Questa guida funziona su New 3DS, Old 3DS e 2DS in TUTTE le regioni col firmware 11.0 o inferiore.
 
-___
+Questa guida usa arm9loaderhax, il metodo migliore e più nuovo di firmware personalizzato che ti da quasi il pieno controllo del 3DS già dai primi millisecondi di accensione, similmente al BootMii per la Wii. I benefici sono numerosi, quindi vi consigliamo di usare questa guida poichè tutti gli altri metodi sono oramai obsoleti (come menuhax, anche se poi lo useremo per necessità nei passi futuri della guida).
 
-**Before beginning the guide, you must know the risks of 3DS hacking: EVERY time you modify your system, there is always the potential for an UNRECOVERABLE brick. They're rare, but still a possibility so make sure you follow ALL directions EXACTLY.**
+#### Se tutto va secondo i piani, tu non perderai nessun dato e niente di ciò che avevi prima di iniziare (giochi, NNID, salvataggi ecc. verranno preservati)
 
-This guide is designed to help a user take a completely unmodified 3DS from full stock
-firmware to arm9loaderhax powered custom firmware (which allows almost full control of the device for things such as installing software to the home menu).
+Una gran parte della guida si basa sui backup e sui downgrade, quindi l'intero processo può richiedere svariate ore grazie al lento processore del 3DS
 
-**There has been some confusion among users about what devices they own and their names. See [this](Device-Info) page for images of each kind of 3DS.**
+#### Tutte le regioni ora sono compatibili grazie al nuovo metodo di installazione!
 
-This guide will work on New 3DS, Old 3DS, and 2DS in ALL regions on firmware 11.0.0 or below.
+Questa guida è stata scritta da Plailect e dal suo team, noi (Francesco, Giuseppe e Mattia) ci siamo solo limitati a tradurre. Guarda la pagina dei crediti alla fine, la guida non esisterebbe senza queste persone.
 
-This guide uses arm9loaderhax, the newest and best method of Custom Firmware that gives us nearly full control of the system only milliseconds into boot, which is similar to the effect of BootMii for the Wii. The benefits of this are numerous, and as such it is recommended to use this guide over any other that relies on outdated software (such as menuhax or rxTools).
+#### Sii sicuro che la tua scheda SD sia [MBR, non GPT](http://www.howtogeek.com/245610)
 
-**If everything goes according to plan, you will lose no data and end up with everything that you started with (games, NNID, saves, etc will be preserved).**
-
-A large part of this guide is lengthy NAND dumps and downgrades, so the entire process can take *several* hours thanks to the 3DS's slow processor.
-
-**ALL regions are now compatible thanks to the new method of installation!**
-
-This guide was written by me with the process refined and software developed by the fine folks over at #Cakey on Freenode. See the credits page for the full credits, this guide would not exist without them.
-
-**Your SD card should be [MBR, not GPT](http://www.howtogeek.com/245610/)**.
-
-If you need to format a brand new SD card, you can use [this](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) tool set to an Allocation Unit Size of 32K.
+Se devi formattare una nuova SD, puoi usare [questo tool](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) per allocare l'Allocation Unit Size of 32K
 
 Sha256Sum | Zip File
 :---: | :---:
