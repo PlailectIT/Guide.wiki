@@ -1,4 +1,4 @@
-<h4 align="center">If you appreciate this guide, I accept donations.</h4>
+<h4 align="center">Se hai apprezzato la guida, accettiamo donazioni.</h4>
 
 ---
 
