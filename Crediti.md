@@ -1,3 +1,6 @@
+Crediti:
+Un grazie a Giuseppe Terrana, Mattia Lobriglio e Francesco Ammirati per la traduzione e revisione della guida, precisiamo che LORO si sono soltanto limitati a tradurre, la guida è stata scritta interamente da Plailect e il suo team ❤
+
 *If I forgot you here, contact me and I'll add your name.*
 + b1l1s for 2xrsa and screeninit
 + AHP_Person for the original code.bin
