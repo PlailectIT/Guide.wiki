@@ -3,7 +3,7 @@ Se non riesci ad avviare il tuo 3DS, si prega di consultare la sezione relativa 
 
 (Questa sezione è abbastanza lunga, prova a usare Ctrl+F per cercare il tuo problema.)
 
-**Se non riesci a risolvere il problema ed hai bisogno d'aiuto, si prega di incollare il contenuto di tutti i file .log rilevanti nella vostra root dell'SD su [GitHub Gist](https://gist.github.com), poi per essere aiutato vieni con una dettagliata e di parlare con noi dicendo anche tutte le soluzioni che hai provato.**
+**Se non riesci a risolvere il problema ed hai bisogno d'aiuto, si prega di incollare il contenuto di tutti i file .log rilevanti nella vostra root dell'SD su [GitHub Gist](https://gist.github.com), poi per essere aiutato vieni con una dettagliata descrizione e di parlare con noi dicendo anche tutte le soluzioni che hai provato.**
 
 ## <a name="ts_browser" />Un exploit (falla) basato sul browser non funziona
 Gli exploit basati sul browser (come browserhax e 2xrsa) sono veramente instabili e crashano frequentemente, ma possono essere "risolti" seguendo le prossime istruzioni.
