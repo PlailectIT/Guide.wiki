@@ -1,65 +1,65 @@
-+ <a name="faq_latestfw" />**Q:** *I am on the latest firmware version, is my device hackable?*    
-  **A:** Yes, but only by [downgrading its firmware](Firmware-Downgrade/) (see [this](https://www.reddit.com/r/3dshacks/comments/4iry4s/)).
++ <a name="faq_latestfw" />**Q:** *Sono sull'ultima versione del firmware, il mio device è hackerabile?*    
+  **A:** Si, ma solo [downgradando il firmware](Firmware-Downgrade/) (guarda [questo](https://www.reddit.com/r/3dshacks/comments/4iry4s/)).
 
-+ <a name="faq_n3ds" />**Q:** *Do I have to do anything different for New 3DS vs and Old 3DS or 2DS?*    
-  **A:** All device models are done in the same way with the software used autodetecting which device you have
++ <a name="faq_n3ds" />**Q:** *Devo fare qualcosa di differente da New 3DS a Old 3DS o 2DS?*    
+  **A:** Tutti i modelli sono fatti nella stessa maniera,e il software auto-determina il dispositivo che hai
 
-+ <a name="faq_updatecfw" />**Q:** *How do I update Luma3DS?*    
-  **A:** Use Luma3DS Updater
++ <a name="faq_updatecfw" />**Q:** *Come aggiorno Luma3DS?*    
+  **A:** Usa Luma3DS Updater
 
-+ <a name="faq_rednand" />**Q:** *What is the difference between RedNAND and EmuNAND?*    
-  **A:** RedNAND and EmuNAND are both different types of [NAND redirection](http://3dbrew.org/wiki/NAND_Redirection) with small differences in the way they are handled behind the scenes. The main advantage to using RedNAND instead of EmuNAND is that RedNAND will *always* use the smallest [NAND size](NAND-Size) the device offers, regardless of the size of the SysNAND chip. For example, a New 3DS user with a 1.8GB internal NAND chip will only have to use 1.2GB for all RedNAND backups.
++ <a name="faq_rednand" />**Q:** *Qual è la differenza tra RedNAND e EmuNAND?*    
+  **A:** RedNAND e EmuNAND sono differenti tipi di [reindirizzamento di NAND](http://3dbrew.org/wiki/NAND_Redirection) con piccole differenze nei modi in qui vengono gestiti dietro le quinte. Il principale vantaggio di usare RedNAND invece di EmuNAND è che usa *sempre* ia minima [grandezza della NAND](NAND-Size) che il dispositivo offre, indipendentemente del chip della SysNAND. Per esempio, un nutente New3DS con 1.8GB NAND chip userà soltanto 1.2GB per tutti i backup RedNAND
 
-+ <a name="faq_gatewaysky" />**Q:** *I heard about this thing I have to pay for (Gateway, Sky3DS, etc), is that something I need?*    
-  **A:** No. arm9loaderhax is a superior method of loading hax that runs early in boot and opens up the opportunity for things such as true custom firmware.
++ <a name="faq_gatewaysky" />**Q:** *Ho sentito parlare di questa cosa, devo pagare per (Gateway, Sky3DS, ect), e qualcosa di qui ho bisogno?*    
+  **A:** No. arm9loaderhax è un metodo superiore per caricare hax che si avviano presto durante il boot (accensione).
 
-+ <a name="faq_gatewaysaves" />**Q:** *How do I move saves from an existing Gateway setup to device installed games?*    
-  **A:** See [this](https://gbatemp.net/threads/425743/)
++ <a name="faq_gatewaysaves" />**Q:** *Come muovo i salvataggi da una installazione esistente Gateway a i giochi installati sul 3DS *    
+  **A:** Guarda [questo](https://gbatemp.net/threads/425743/)
 
 + <a name="faq_need" />**Q:** *What do I need to do this guide?*    
   **A:** This guide can be completely done with free software and **(if you have no browser)** a compatible game   
 
-+ <a name="faq_risky" />**Q:** *How risky is hacking my console?*    
-  **A:** Bricks are now *basically* impossible unless you ignore/circumvent all safety checks.
++ <a name="faq_risky" />**Q:** *Quanto è alto il rischio di problemi durante l'hacking?*    
+  **A:** Il brick e *quasi* impossibile a meno chè ignori tutti i controlli di sicurezza.
 
-+ <a name="faq_piracy" />**Q:** *Can I pirate games with this?*    
-  **A:** [Yes](https://github.com/Cruel/freeShop/releases/latest). Do not ask me any further questions related to piracy than are answered here, there are plenty of other resources for that.
++ <a name="faq_piracy" />**Q:** *Posso piratare i giochi con questo?*    
+  **A:** [Si](https://github.com/Cruel/freeShop/releases). Non chiedetemi nessuna informazione relativa alla pirateria, ci sono altre risorse dedicate ad essa.
 
-+ <a name="faq_piracy_online" />**Q:** *Can I play online with pirated games without getting banned?*    
-  **A:** If you installed the CIA file, you won't get banned. If you are using a flashcart, you might be.
++ <a name="faq_piracy_online" />**Q:** *Posso giocare online ai giochi piratati senza esser bannato?*    
+  **A:** Se hai installato il file .cia, non sarai bannato. Se usi una flashcard, potresti esserlo.
 
-+ <a name="faq_piracy_header" />**Q:** *Do I need this thing I heard about called a private header?*    
-  **A:** Those are only needed for flashcarts, not CIA installed games.
++ <a name="faq_piracy_header" />**Q:** *Ho bisogno di queste cose che ho visto per un private header*    
+  **A:** Quelli sono richiesti per i giochi flashcard, non .cia.
 
-+ <a name="faq_homebrew" />**Q:** *Can I run awesome homebrew and emulators with this?*    
-  **A:** Yes! Custom Firmware not only enables the Homebrew Launcher, but it also will give you hacks on all versions, which means you keep it forever, even with updates.
++ <a name="faq_homebrew" />**Q:** *Posso eseguire software homebrew ed emulatori con questo?*    
+  **A:** Si! Il firmware personalizzato non permette soltanto di eseguire l'Homebrew Launcher, ma ti dà le "hacks" (ti permette di fare ciò che vuoi) in tutte le versioni esistenti, e le terrai per sempre, anche aggiornando versione.
 
-+ <a name="faq_regionfree" />**Q:** *Can I use this to play games from other regions?*    
-  **A:** Luma3DS supports Region Free patches, which enables users to install games from any region without any extra modification or steps.
++ <a name="faq_regionfree" />**Q:** *Posso usare questo per giocare a giochi di altre regioni?*    
+  **A:** Luma3DS supporta la Region Free, che ti permette di abilitarle e di giocare e installare giochi di altre regioni senza ulteriori passaggi o modifiche.
 
-+ <a name="faq_updates" />**Q:** *Is it safe to update CFW SysNAND?*    
-  **A:** Yes, but if you are feeling apprehensive you can wait until there is confirmation it works.
++ <a name="faq_updates" />**Q:** *È sicuro aggiornare la SysNAND CFW (custom firmware, firmware personalizzato)?*    
+  **A:** Si, ma per esser sicuro puoi aspettare che il contenuto dell'aggiornamento venga controllato e confermato da noi.
 
-+ <a name="faq_support" />**Q:** *Where should I go for support?*    
-  **A:** For support, ask for help at [#3dshacks on Rizon IRC](https://gate.omicron.pw).  
++ <a name="faq_support" />**Q:** *Dove vado per del supporto?*    
+  **A:** Per supporto, chiedimi pure su [#3dshacks su Rizon IRC](https://gate.omicron.pw).  
 
-+ <a name="faq_le4gbsd" />**Q:** *Can I do this with a 4GB (or smaller) SD card?*    
-  **A:** Thanks to the new CTRNAND method, yes!
++ <a name="faq_le4gbsd" />**Q:** *Posso fare ciò con un SD di 4GB o inferiore?*    
+  **A:** Grazie al nuovo metodo CTRNAND, si!
 
-+ <a name="faq_ge128gbsd" />**Q:** *Can I use a 128 GB (or larger) SD card?*    
-  **A:** Yes, but some users have reported slowdowns when using such large sizes. Note that you cannot format the card with exFAT; you need to format it with FAT32.
++ <a name="faq_ge128gbsd" />**Q:** *Posso usare una SD da 128GB o superiore?*    
+  **A:** Si, ma alcuni utenti hanno segnalato rallentamenti usando SD di queste dimensioni. Ricorda che non puoi formattare in exFAT, ma solo in FAT32. 
 
-+ <a name="faq_movesd" />**Q:** *How do I move to a new SD card at the end of this?*    
-  **A:** Just copy all the files to the new SD card.
++ <a name="faq_movesd" />**Q:** *Cosa devo spostare dall'SD se devo cambiarla e metterne una nuova?*    
+  **A:** Copia semplicemente tutti i file contenuti nell'SD.
 
-+ <a name="faq_NNID" />**Q:** *Can I keep my NNID?*    
-  **A:** If you start with an NNID and follow every step, you will end up keeping your NNID at the end.
++ <a name="faq_NNID" />**Q:** *Posso tenere il mio NNID?*    
+  **A:** Se inizi con un NNID e segui tutti i passaggi, finirai tutto ciò conservando il tuo NNID.
 
-+ <a name="faq_systransfer" />**Q:** *What about System Transfers?*    
-  **A:** Once you have completed the guide, you can system transfer to and from an arm9loaderhax'd 3DS or 2DS exactly like you would a regular stock console or EmuNAND (you will lose any non-legitimate games/themes/DLC in the transfer; saves will stay even for games that are lost).
++ <a name="faq_systransfer" />**Q:** *Per il trasferimento 3DS?*    
+  **A:** Dopo che hai completato la guida, puoi fare il trasferimento 3DS tranquillamente da un 3DS con arm9loaderhax a un 3DS senza di esso come faresti con un regolare 3DS (perderai tutti i giochi/temi/DLC illegittimi, ma i salvataggi rimarranno.
 
-+ <a name="faq_nopc" />**Q:** *Can I do this without a computer (e.g. an Android phone)?*    
-  **A:** This guide, as of now, requires a computer to inject FBI into Health & Safety.
++ <a name="faq_nopc" />**Q:** *Posso fare ciò senza un computer (ma ad esempio con un telefono Android)?*    
+  **A:** Questa guida, per adesso, richiede un computer per iniettare FBI nell'applicazione di Salute e Sicurezza.
 
-+ <a name="faq_problem" />**Q:** *Help! Something bad happened and now I cannot boot...*    
-  **A:** Please look at the [[troubleshooting guide|Troubleshooting]].
++ <a name="faq_problem" />**Q:** *Aiuto! Qualcosa è andato storto e ora non mi fa accendere il 3DS...*    
+  **A:** Per favore dai un'occhiata alla [[guida Risoluzione dei Problemi|Troubleshooting]].
