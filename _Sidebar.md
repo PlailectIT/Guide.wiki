@@ -1,6 +1,6 @@
 [Home](https://github.com/PlailectIT/Guide/wiki)    
 [FAQ](FAQ)    
-[Risoluzione dei Problemi](https://github.com/PlailectIT/Guide/wiki/Troubleshooting)   
+[Risoluzione dei Problemi](Troubleshooting)   
 
 [OTP Info](OTP-Info)    
 [Grandezza della NAND](NAND-Size)    
