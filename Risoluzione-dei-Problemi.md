@@ -80,13 +80,13 @@ Questo accade raramente, la ragione è sconosciuta. I pulsanti funzionano lo ste
     + Old 3DS: [`firmware.bin`](https://mega.nz/#!5hsSTK6Q!u3o0qQ8BTcnEXj11kHizg3yKXPxH-JXGNBlKi22YrO0) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDQU9DOXZFenRqaXc))
 2. Prova [questo payload di test](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing)).
    1. Rinomina `/arm9loaderhax.bin`, se esiste, a una cosa a tuo piacere.
-   2. Piazza l'`arm9loaderhax.bin` CONTUNUA TRADUZIONE.
-   3. Insert your SD card into your 3DS and power on.
-   4. Press (A). Your 3DS should power off; this means arm9loaderhax is working and something else is broken; your device is **not** bricked.
-4. If you previously downgraded with Gateway, read [this](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
-3. Your 3DS may be bricked. For support, ask for help at [#3dshacks on Rizon IRC](https://gate.omicron.pw/).
+   2. Sposta l'`arm9loaderhax.bin` dall'archivio linkato alla root dell'SD.
+   3. Inserisci la SD nel tuo 3DS e accendilo.
+   4. Premi (A). Il tuo 3DS dovrebbe spengnersi; questo significa che arm9loaderhax funziona e qualcs'altro è rotto; il tuo dispositivo **non è** brickato.
+4. Se tu prima hai downgraedato con Gateway, leggi [questo](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
+3. Il tuo 3DS potrebbe essere brickato. Per assistenza, chiedi aiuto a [#3dshacks su Rizon IRC](https://gate.omicron.pw/).
 
-## <a name="ts_sys_blue" />Blue screen on boot (bootrom error)
+## <a name="ts_sys_blue" />Schermo blu all'avvio (bootrom error)
 
-1. Your 3DS is bricked.
-2. You will need to get a [hardmod](https://gbatemp.net/threads/414498/) or repair / replace the device.
+1. Il tuo 3DS è brickato.
+2. Hsi bisogno della [hardmod](https://gbatemp.net/threads/414498/) o riparare / rimpiazzare il device.
