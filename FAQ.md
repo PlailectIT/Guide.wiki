@@ -62,4 +62,4 @@
   **A:** Questa guida, per adesso, richiede un computer per iniettare FBI nell'applicazione di Salute e Sicurezza.
 
 + <a name="faq_problem" />**Q:** *Aiuto! Qualcosa è andato storto e ora non mi fa accendere il 3DS...*    
-  **A:** Per favore dai un'occhiata alla [[guida Risoluzione dei Problemi|Troubleshooting]].
+  **A:** Per favore dai un'occhiata alla [guida Risoluzione dei Problemi](https://github.com/PlailectIT/Guide/wiki/Troubleshooting).
