@@ -1,65 +1,66 @@
-If you are unable to boot your 3DS, please look for the section relevant to you, and follow the instructions. Once a solution works for you, you can proceed on with the main guide.
+Se non riesci ad avviare il tuo 3DS, si prega di consultare la sezione relativa al tuo problema e seguire le istruzioni. Una volta che le soluzioni risolvono il problema, potrai procedere nella guida principale.
 
-(The section is fairly long, try using Ctrl+F to search for your issue.)
 
-**If you still cannot solve your issue and need to reach out for help, please paste the contents of all relevant .log files from the root of your SD card into a [Gist](https://gist.github.com/), then come for help prepared with a detailed description of your problem and what you've tried.**
+(Questa sezione è abbastanza lunga, prova a usare Ctrl+F per cercare il tuo problema.)
 
-## <a name="ts_browser" />A browser based exploit is not working
-Browser based exploits (such as browserhax or 2xrsa) are often unstable and crash frequently, but they can sometimes be fixed by doing the following steps.
+**Se non riesci a risolvere il problema ed hai bisogno d'aiuto, si prega di incollare il contenuto di tutti i file .log rilevanti nella vostra root dell'SD su [GitHub Gist](https://gist.github.com), poi per essere aiutato vieni con una dettagliata e di parlare con noi dicendo anche tutte le soluzioni che hai provato.**
 
-1. Open the browser, then open the browser settings
-   1. Scroll to the bottom and Initialize Savedata (it also may be called Clear All Save Data)
-   2. Try the exploit again
+## <a name="ts_browser" />Un exploit (falla) basato sul browser non funziona
+Gli exploit basati sul browser (come browserhax e 2xrsa) sono veramente instabili e crashano frequentemente, ma possono essere "risolti" seguendo le prossime istruzioni.
 
-## <a name="ts_safe_a9lh" />System boots directly SafeA9LHInstaller
-You copied the wrong `arm9loaderhax.bin` file to your SD card (you were only supposed to copy the `3ds` folder and `SafeA9LHInstaller.dat` file from the SafeA9LHInstaller zip).
+1. Apri il browser, e apri le impostazioni del browser
+   1. Vai fino alla fine delle impostazioni e clicca Elimina tutti i dati salvati
+   2. Riprova l'exploit
 
-1. Use the correct `arm9loaderhax.bin`
-   1. Copy `arm9loaderhax.bin` from the Luma3DS zip to the root of your SD card
-   2. Reboot holding select and continue
+## <a name="ts_safe_a9lh" />Il sistema si avvia direttamente in SafeA9LHInstaller
+Hai copiato il file `ar9loaderhax.bin` sbagliato nella tua scheda SD (si deve solo copiare la cartella `3ds` e il file `SaveA9LHInstaller.dat` dall'archivio SaveA9LHInstaller che hai scaricato.
 
-## <a name="ts_safe_a9lh_screen" />SafeA9LHInstaller shows a glitched screen
-This happens occasionally, but the reason is unknown. The buttons will still work, but the screen will be glitched looking.
+1. Usa il corretto`arm9loaderhax.bin`
+   1. Copia `arm9loaderhax.bin` dallo zip di Luma3DS nella root della tua SD
+   2. Riavvia tenendo premuto SELECT e continua
 
-1. Follow instructions as normal
-   1. Press (Select) and arm9loaderhax will be installed
-   2. The console will reboot
+## <a name="ts_safe_a9lh_screen" />SaveA9LHInstaller mostra una schermata glitchata (errata)
+Questo accade raramente, la ragione è sconosciuta. I pulsanti funzionano lo stesso, ma lo schermo sarà glitchato.
 
-## <a name="ts_dsiware" />After doing the DSiWare Downgrade, my hacked save is gone
+1. Segui le istruzioni normalmente
+   1. Premi SELECT e arm9loaderhax verrà installato
+   2. La console si riavvierà
 
-1. If you don't have the game at all, link the NNID you bought the game with to **3DS #2** and download it on **3DS #2**
-1. On **3DS #1**, do [DSiWare Downgrade - Section III - Installing the save](DSiWare-Downgrade#section-iii---installing-the-save)
-3. On **3DS #1**, go to System Settings, "Data Management", "DSiWare", then copy your DSiWare game to your SD card
-4. Either put **3DS #1**'s SD card in **3DS #2**, or rename the `Nintendo 3DS` on **3DS #2**'s SD card and copy the `Nintendo 3DS` folder from **3DS #1**'s SD card to **3DS #2**'s SD card
-4. On **3DS #2**, go to System Settings, "Data Management", "DSiWare", then copy your DSiWare game to the system
+## <a name="ts_dsiware" />Dopo aver fatto il downgrade DsiWare 
+
+1. Se non hai il gioco comprato, completa il tuo NNID dove hai comprato il gioco nel **3DS #2** e scaricalo sul **3DS #2**
+1. Sul **3DS #1**, fai [il DsiWare Downgrade - sezione III - installazione del salvataggio](DSiWare-Downgrade#section-iii---installing-the-save)
+3. Sul **3DS #1**, vai nelle impostazioni della console, "Gestione Dati", "DSiWare", poi copia il gioco DSiWare sulla tua SD
+4. O metti l'SD del **3DS #1** nel **3DS #2**, o rinominare la cartella `Nintendo 3DS` del **3DS #2** e copiare la cartella  `Nintendo 3DS` dalla SD del **3DS #1** alla SD del **3DS #2**
+4. Sul **3DS #2**, vai nelle impostazioni della console, "Gestione Dati", "DSiWare", e poi copia il gioco DsiWare nella console
 5. Return your SD cards to normal, then continue with the DSiWare Downgrade
 
-## <a name="ts_otp_helper" />Decrypt9 or Hourglass9 won't restore / can't find my NAND backup
+## <a name="ts_otp_helper" />Decrypt9 o HourGlass9 non ripristinano / trovano i backup della NAND
 
-1. Make sure you do not have any folder named "Decrypt9" on **the root** of your SD card
-1. Try redownloading and recopying the OTPHelper files
-3. Try checking your SD card file system with something like `fsck.vfat <sd partition path>` (on *nix) or `CHKDSK <sd drive letter> /F` (on Windows)
-2. Try backing up your SD card files, then formatting it and copying them back
-5. Try a different SD card
+1. Assicurati di non avere nessuna cartella chiamata "Decrypt9" sulla **root** della tua SD
+1. Prova a riscaricare e copiare i file di OTPHelper
+3. Prova a controllare la tua SD con qualcosa simile a `fsck.vfat <sd partition path>` (on *nix) o `CHKDSK <sd drive letter> /F` (su Windows)
+2. Prova a fare il backup dei file della tua SD, formattala e ricopia i file
+5. Prova una SD differente
 
-## <a name="ts_sys_down" />Black screen on SysNAND boot
+## <a name="ts_sys_down" />Schermo nero durante l'avvio della SysNAND 
 
-1. Try booting with your SD card out, and then reinserting it after booting.
-   1. Power off your 3DS by holding down the power button.
-   2. Take out the SD card.
-   3. Power on the 3DS.
-   4. When the home menu appears, reinsert your SD card.
-2. If you have a hardmod and a NAND backup, flash the backup back to SysNAND.
-3. Try booting into recovery mode and updating your system.    
-   *This probably will not work for an Old 3DS downgraded to 2.1.0*    
-   **This will BRICK a New 3DS downgraded to 2.1.0**
-   1. Power off your 3DS by holding down the power button.
-   2. Hold L+R+A+Up.
-   3. Power on the 3DS.
-   4. If you enter safe mode, update your 3DS *only if you have an entrypoint for the latest FW version and it is possible to downgrade from it* and attempt the downgrade again.
-4. Your 3DS may be bricked. For support, ask for help at [#3dshacks on Rizon IRC](https://gate.omicron.pw/).
+1. Prova ad avviare il 3DS senza l'SD, e reinserirla dopo l'avvio.
+   1. Spegni il tuo 3DS premendo il pulsante power.
+   2. Estrai l'SD.
+   3. Accendi il 3DS.
+   4. Quando la schermata HOME appare, reinserisci la sheda SD.
+2. Se hai l'HardMod e un backup della NAND, flasha il backup della SysNAND.
+3. Prova ad avviare il 3DS in modalità recovery ed ad aggiornare il tuo sistema.    
+   *Questo probabilmente non funzionerà su un Old 3DS downgraedato alla 2.1*    
+   **Questo MANDERÀ IN BRICK IL NEW 3DS*
+   1. Spegni il 3DS downgraedato alla 2.1.0 tenendo premuto il pulsante Power.
+   2. Tieni premuto L+R+A+SU.
+   3. Accendi il 3DS.
+   4. Se entri in modalità sicura, aggiorna il 3DS *solo se si ha un entrypoint all'ultima versione del firmware ed è possibile downgraedare il 3DS da là* e riprova il downgrade.
+4. Il tuo 3DS potrebbe essere brickato. Per supporto, chiedi aiuto a [#3dshacks su Rizon IRC](https://gate.omicron.pw/).
 
-## <a name="ts_sys_a9lh" />Black screen on SysNAND boot after installing arm9loaderhax
+## <a name="ts_sys_a9lh" />Schermo nero all'avvio della SysNAND dopo l'installazione di arm9loaderhax
 
 1. Ensure you have a working payload.
    1. Check for the existence of `arm9loaderhax.bin` in the root of your SD card.
