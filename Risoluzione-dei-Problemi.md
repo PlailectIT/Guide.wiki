@@ -62,25 +62,25 @@ Questo accade raramente, la ragione è sconosciuta. I pulsanti funzionano lo ste
 
 ## <a name="ts_sys_a9lh" />Schermo nero all'avvio della SysNAND dopo l'installazione di arm9loaderhax
 
-1. Ensure you have a working payload.
-   1. Check for the existence of `arm9loaderhax.bin` in the root of your SD card.
-2. Try resetting Luma's config and fix options
-   1. Delete `/luma/config.bin` from your SD card
-   2. Set your options when it boots
-2. Test booting Hourglass9
-   2. On Luma3DS, hold Start on boot
-3. Try deleting home menu's extdata
-   13. Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card
-       + EUR Region: Delete `00000098`
-       + JPN Region: Delete `00000082`
-       + USA Region: Delete `0000008f`
-5. If you are **not** running a 3.X or 4.X NAND, make sure you do not have a `firmware.bin` file in `/luma/`
-4. If you are on a 3.X or 4.X NAND, make sure you have copied the following `firmware.bin` file to `/luma/`
+1. Assicurati di avere un payload funzionante.
+   1. Controlla l'esistenza di `arm9loaderhax.bin` nella root della tua SD.
+2. Prova a resettare il config di Luma e aggiustare le impostazioni
+   1. Cancella `/luma/config.bin` dalla tua SD
+   2. Imposta le tue opzioni quando il 3DS si accende
+2. Prova ad avviare Hourglass9
+   2. Su Luma3DS, premi START durante l'avvio
+3. Prova ad eliminare l'extdata del menù home
+   13. Vai a `/Nintendo 3DS/(32 caratteri)/(32 caratteri)/extdata/00000000/` sulla tua SD
+       + EUR Region: Cancella `00000098`
+       + JPN Region: Cancella `00000082`
+       + USA Region: Cancella `0000008f`
+5. Se **non** stai usando la NAND 3.x o 4.x, assicurati di non avere il `firmware.bin` nella cartella `/luma/`
+4. Se sei sulla NAND 3.X o 4.X, assicurati di aver copiato il file che adesso scaricherai nella cartella `/luma/`
     + New 3DS: [`firmware.bin`](https://mega.nz/#!U91yCaoR!JU1lB8ZqlihyHXcUCwQs95X4-xIzCF8au3RVq8CbKQw) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdm9wODhtUDRVMjg))
     + Old 3DS: [`firmware.bin`](https://mega.nz/#!5hsSTK6Q!u3o0qQ8BTcnEXj11kHizg3yKXPxH-JXGNBlKi22YrO0) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDQU9DOXZFenRqaXc))
-2. Try [this test payload](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing)).
-   1. Rename `/arm9loaderhax.bin`, if it exists, to something else.
-   2. Place the `arm9loaderhax.bin` from the archive linked above in your SD root.
+2. Prova [questo payload di test](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing)).
+   1. Rinomina `/arm9loaderhax.bin`, se esiste, a una cosa a tuo piacere.
+   2. Piazza l'`arm9loaderhax.bin` CONTUNUA TRADUZIONE.
    3. Insert your SD card into your 3DS and power on.
    4. Press (A). Your 3DS should power off; this means arm9loaderhax is working and something else is broken; your device is **not** bricked.
 4. If you previously downgraded with Gateway, read [this](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
